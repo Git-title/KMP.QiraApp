@@ -8,7 +8,7 @@ plugins {
 }
 
 kotlin {
-    jvm()
+    jvm("desktop")
     
     androidLibrary {
        namespace = "org.example.qiraapp.shared"
@@ -20,9 +20,6 @@ kotlin {
        }
        androidResources {
            enable = true
-       }
-       withHostTest {
-           isIncludeAndroidResources = true
        }
     }
     
@@ -39,9 +36,6 @@ kotlin {
             implementation(libs.compose.uiToolingPreview)
             implementation(libs.androidx.lifecycle.viewmodelCompose)
             implementation(libs.androidx.lifecycle.runtimeCompose)
-        }
-        commonTest.dependencies {
-            implementation(libs.kotlin.test)
         }
     }
 }
